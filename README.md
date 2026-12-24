@@ -10,6 +10,14 @@
 
 A one-page resume for graduate students in public affairs, urban planning and policy. Address, name and contact details sit on one header line above a heavy rule. Underlined capital section titles lead into Education, Experience, Volunteer Work, Conferences and Events, Skills and Affiliations, with organisations in bold capitals, roles in italics and dates at the right edge. Set in a classic serif on US Letter.
 
+## Who this is for
+
+Students and graduates of UCLA Luskin Public Affairs writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UCLA Luskin Public Affairs resume template, UCLA Luskin Public Affairs resume, UCLA Luskin Public Affairs CV, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
